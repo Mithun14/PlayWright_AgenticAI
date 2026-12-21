@@ -1,0 +1,1 @@
+{"test_case_id": "HIST-001", "title": "Verify learner enrollment in open course", "summary": "Learner enrolls in course with seats available", "steps_text": ["Open course catalogue", "Select available course", "Enroll"], "approved": true}

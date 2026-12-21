@@ -1,0 +1,70 @@
+{
+  "web_ui": [
+    "navigation",
+    "form_validation",
+    "session_expiry",
+    "browser_compatibility",
+    "visual_regression",
+    "accessibility"
+  ],
+  "mobile": [
+    "permissions",
+    "app_lifecycle",
+    "offline_mode",
+    "orientation",
+    "interruptions",
+    "device_compatibility"
+  ],
+  "api": [
+    "http_methods",
+    "status_codes",
+    "schema_validation",
+    "authentication",
+    "authorization",
+    "idempotency",
+    "pagination",
+    "rate_limiting",
+    "contract_testing"
+  ],
+  "performance": [
+    "workload_model",
+    "load",
+    "stress",
+    "spike",
+    "soak",
+    "latency_percentiles",
+    "throughput",
+    "resource_saturation"
+  ],
+  "database": [
+    "crud",
+    "constraints",
+    "transactions",
+    "isolation",
+    "data_integrity",
+    "migration",
+    "backup_restore"
+  ],
+  "security": [
+    "authentication",
+    "authorization",
+    "input_validation",
+    "session_management",
+    "sensitive_data_exposure"
+  ],
+  "integration": [
+    "contract",
+    "timeout",
+    "retry",
+    "message_ordering",
+    "duplicate_delivery",
+    "eventual_consistency"
+  ],
+  "reliability": [
+    "failover",
+    "recovery",
+    "graceful_degradation",
+    "dependency_failure",
+    "graceful_shutdown"
+  ]
+}

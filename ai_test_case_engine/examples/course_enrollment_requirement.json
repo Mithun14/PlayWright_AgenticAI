@@ -1,0 +1,36 @@
+{
+  "project": "LMS",
+  "suite_name": "LMS",
+  "sub_suite_name": "Course Enrollment",
+  "requirements": [
+    {
+      "requirement_id": "REQ-ENR-001",
+      "text": "An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "priority": "High",
+      "acceptance_criteria": [
+        "Authenticated learner can enroll when seats are available",
+        "Duplicate enrollment is rejected",
+        "Enrollment is rejected when capacity is reached",
+        "Concurrent requests preserve the capacity limit"
+      ],
+      "business_rules": [
+        {
+          "rule_id": "BR-001",
+          "text": "Learner must be authenticated"
+        },
+        {
+          "rule_id": "BR-002",
+          "text": "Duplicate enrollment is prohibited"
+        },
+        {
+          "rule_id": "BR-003",
+          "text": "Enrollment count must not exceed course capacity"
+        }
+      ],
+      "constraints": [
+        "Capacity is a positive integer",
+        "Test in an authorized non-production environment"
+      ]
+    }
+  ]
+}

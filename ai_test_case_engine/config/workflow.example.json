@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "project": "ProjectA",
+    "module": "FeatureB",
+    "test_type": "Regression",
+    "environment": "QA",
+    "build_id": "BUILD102"
+  },
+  "approval_mode": "automatic",
+  "reporting": {
+    "formats": [
+      "json",
+      "xlsx",
+      "html",
+      "pdf"
+    ],
+    "unique_execution_directory": true,
+    "never_overwrite": true
+  },
+  "execution": {
+    "enabled": false,
+    "note": "Enable only after adding and approving environment-specific runner adapters."
+  }
+}

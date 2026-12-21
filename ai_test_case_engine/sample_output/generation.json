@@ -1,0 +1,709 @@
+{
+  "project": "LMS",
+  "suite_name": "LMS",
+  "sub_suite_name": "Course Enrollment",
+  "requirements": [
+    {
+      "requirement_id": "REQ-ENR-001",
+      "text": "An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "priority": "High",
+      "acceptance_criteria": [
+        "Authenticated learner can enroll when seats are available",
+        "Duplicate enrollment is rejected",
+        "Enrollment is rejected when capacity is reached",
+        "Concurrent requests preserve the capacity limit"
+      ],
+      "business_rules": [
+        {
+          "rule_id": "BR-001",
+          "text": "Learner must be authenticated"
+        },
+        {
+          "rule_id": "BR-002",
+          "text": "Duplicate enrollment is prohibited"
+        },
+        {
+          "rule_id": "BR-003",
+          "text": "Enrollment count must not exceed course capacity"
+        }
+      ],
+      "constraints": [
+        "Capacity is a positive integer",
+        "Test in an authorized non-production environment"
+      ],
+      "source": "User supplied"
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario_id": "TS-0001",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "title": "Verify the permitted business flow: REQ-ENR-001",
+      "description": "Verify the permitted business flow. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "category": "Positive",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Negative Testing",
+        "Positive Testing"
+      ],
+      "risk": "High",
+      "assumptions": [
+        "Applicability must be confirmed against detailed acceptance criteria."
+      ]
+    },
+    {
+      "scenario_id": "TS-0002",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "title": "Verify prohibited or invalid conditions: REQ-ENR-001",
+      "description": "Verify prohibited or invalid conditions. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "category": "Negative",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Negative Testing"
+      ],
+      "risk": "High",
+      "assumptions": [
+        "Applicability must be confirmed against detailed acceptance criteria."
+      ]
+    },
+    {
+      "scenario_id": "TS-0003",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "title": "Verify relevant minimum, maximum and limit conditions: REQ-ENR-001",
+      "description": "Verify relevant minimum, maximum and limit conditions. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "category": "Boundary",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Negative Testing"
+      ],
+      "risk": "High",
+      "assumptions": [
+        "Applicability must be confirmed against detailed acceptance criteria."
+      ]
+    },
+    {
+      "scenario_id": "TS-0004",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "title": "Verify error and exceptional conditions: REQ-ENR-001",
+      "description": "Verify error and exceptional conditions. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "category": "Exception",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Error Guessing",
+        "Negative Testing"
+      ],
+      "risk": "High",
+      "assumptions": [
+        "Applicability must be confirmed against detailed acceptance criteria."
+      ]
+    },
+    {
+      "scenario_id": "TS-0005",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "title": "Verify relevant interactions with dependent components: REQ-ENR-001",
+      "description": "Verify relevant interactions with dependent components. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "category": "Integration",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Integration Testing",
+        "Negative Testing"
+      ],
+      "risk": "High",
+      "assumptions": [
+        "Applicability must be confirmed against detailed acceptance criteria."
+      ]
+    },
+    {
+      "scenario_id": "TS-0006",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "title": "Verify simultaneous operations where shared state or capacity is involved: REQ-ENR-001",
+      "description": "Verify simultaneous operations where shared state or capacity is involved. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "category": "Concurrency",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Negative Testing"
+      ],
+      "risk": "High",
+      "assumptions": [
+        "Applicability must be confirmed against detailed acceptance criteria."
+      ]
+    },
+    {
+      "scenario_id": "TS-0007",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "title": "Verify authentication, authorization and data access controls where applicable: REQ-ENR-001",
+      "description": "Verify authentication, authorization and data access controls where applicable. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "category": "Security",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Negative Testing",
+        "Security Testing"
+      ],
+      "risk": "High",
+      "assumptions": [
+        "Applicability must be confirmed against detailed acceptance criteria."
+      ]
+    }
+  ],
+  "test_cases": [
+    {
+      "test_case_id": "TC-00001",
+      "title": "REQ-ENR-001 - Valid learner performs permitted action",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "scenario_ids": [
+        "TS-0001"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "summary": "Verify that the system behaves correctly for: Verify the permitted business flow. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "preconditions": [
+        "Learner is authenticated",
+        "Target item is available"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Open the application",
+          "expected_result": "Operation succeeds"
+        },
+        {
+          "step": 2,
+          "action": "Navigate to the item",
+          "expected_result": "The resulting state is persisted"
+        },
+        {
+          "step": 3,
+          "action": "Perform the permitted action",
+          "expected_result": "The resulting state is persisted"
+        }
+      ],
+      "expected_results": [
+        "Operation succeeds",
+        "The resulting state is persisted"
+      ],
+      "priority": "High",
+      "test_type": "Functional",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Negative Testing",
+        "Positive Testing"
+      ],
+      "risk": "High",
+      "source": "Generated",
+      "reused_from": [],
+      "review_status": "Pending Review",
+      "tags": [
+        "Positive"
+      ],
+      "quality_score": 100.0,
+      "duplicate_of": null
+    },
+    {
+      "test_case_id": "TC-00002",
+      "title": "REQ-ENR-001 - Attempt prohibited or invalid action",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "scenario_ids": [
+        "TS-0002"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "summary": "Verify that the system behaves correctly for: Verify prohibited or invalid conditions. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "preconditions": [
+        "Relevant invalid or prohibited condition is established"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Open the application",
+          "expected_result": "Operation is rejected"
+        },
+        {
+          "step": 2,
+          "action": "Attempt the prohibited action",
+          "expected_result": "No invalid state change is persisted"
+        }
+      ],
+      "expected_results": [
+        "Operation is rejected",
+        "No invalid state change is persisted"
+      ],
+      "priority": "High",
+      "test_type": "Functional",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Negative Testing"
+      ],
+      "risk": "High",
+      "source": "Generated",
+      "reused_from": [],
+      "review_status": "Pending Review",
+      "tags": [
+        "Negative"
+      ],
+      "quality_score": 100.0,
+      "duplicate_of": null
+    },
+    {
+      "test_case_id": "TC-00003",
+      "title": "REQ-ENR-001 - Verify values immediately below, at and above the defined limit",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "scenario_ids": [
+        "TS-0003"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "summary": "Verify that the system behaves correctly for: Verify relevant minimum, maximum and limit conditions. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "preconditions": [
+        "The applicable limit is known from an approved requirement"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Prepare below-limit, at-limit and above-limit data",
+          "expected_result": "Below-limit behavior matches the requirement"
+        },
+        {
+          "step": 2,
+          "action": "Attempt the operation for each data point",
+          "expected_result": "At-limit behavior matches the requirement"
+        }
+      ],
+      "expected_results": [
+        "Below-limit behavior matches the requirement",
+        "At-limit behavior matches the requirement",
+        "Above-limit behavior matches the requirement"
+      ],
+      "priority": "High",
+      "test_type": "Functional",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Negative Testing"
+      ],
+      "risk": "High",
+      "source": "Generated",
+      "reused_from": [],
+      "review_status": "Pending Review",
+      "tags": [
+        "Boundary"
+      ],
+      "quality_score": 100.0,
+      "duplicate_of": null
+    },
+    {
+      "test_case_id": "TC-00004",
+      "title": "REQ-ENR-001 - Verify exceptional condition handling",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "scenario_ids": [
+        "TS-0004"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "summary": "Verify that the system behaves correctly for: Verify error and exceptional conditions. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "preconditions": [
+        "The exceptional condition can be safely established"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Establish the exceptional condition",
+          "expected_result": "A meaningful error or recovery response is provided"
+        },
+        {
+          "step": 2,
+          "action": "Perform the operation",
+          "expected_result": "No unintended state change occurs"
+        },
+        {
+          "step": 3,
+          "action": "Inspect user feedback and system state",
+          "expected_result": "No unintended state change occurs"
+        }
+      ],
+      "expected_results": [
+        "A meaningful error or recovery response is provided",
+        "No unintended state change occurs"
+      ],
+      "priority": "High",
+      "test_type": "Functional",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Error Guessing",
+        "Negative Testing"
+      ],
+      "risk": "High",
+      "source": "Generated",
+      "reused_from": [],
+      "review_status": "Pending Review",
+      "tags": [
+        "Exception"
+      ],
+      "quality_score": 100.0,
+      "duplicate_of": null
+    },
+    {
+      "test_case_id": "TC-00005",
+      "title": "REQ-ENR-001 - Verify end-to-end interaction with dependent components",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "scenario_ids": [
+        "TS-0005"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "summary": "Verify that the system behaves correctly for: Verify relevant interactions with dependent components. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "preconditions": [
+        "Required dependent components are available in a test environment"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Initiate the business operation",
+          "expected_result": "Components exchange the expected data"
+        },
+        {
+          "step": 2,
+          "action": "Inspect relevant downstream interactions",
+          "expected_result": "End-to-end result is consistent"
+        },
+        {
+          "step": 3,
+          "action": "Verify persisted result",
+          "expected_result": "End-to-end result is consistent"
+        }
+      ],
+      "expected_results": [
+        "Components exchange the expected data",
+        "End-to-end result is consistent"
+      ],
+      "priority": "High",
+      "test_type": "Functional",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Integration Testing",
+        "Negative Testing"
+      ],
+      "risk": "High",
+      "source": "Generated",
+      "reused_from": [],
+      "review_status": "Pending Review",
+      "tags": [
+        "Integration"
+      ],
+      "quality_score": 100.0,
+      "duplicate_of": null
+    },
+    {
+      "test_case_id": "TC-00006",
+      "title": "REQ-ENR-001 - Verify concurrent requests preserve shared-state constraints",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "scenario_ids": [
+        "TS-0006"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "summary": "Verify that the system behaves correctly for: Verify simultaneous operations where shared state or capacity is involved. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "preconditions": [
+        "A controlled test environment and synchronized clients are available"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Prepare the shared resource at its critical boundary",
+          "expected_result": "System preserves the stated capacity or consistency invariant"
+        },
+        {
+          "step": 2,
+          "action": "Submit concurrent requests",
+          "expected_result": "No duplicate or over-allocation occurs"
+        },
+        {
+          "step": 3,
+          "action": "Inspect final persisted state",
+          "expected_result": "No duplicate or over-allocation occurs"
+        }
+      ],
+      "expected_results": [
+        "System preserves the stated capacity or consistency invariant",
+        "No duplicate or over-allocation occurs"
+      ],
+      "priority": "High",
+      "test_type": "Functional",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Negative Testing"
+      ],
+      "risk": "High",
+      "source": "Generated",
+      "reused_from": [],
+      "review_status": "Pending Review",
+      "tags": [
+        "Concurrency"
+      ],
+      "quality_score": 100.0,
+      "duplicate_of": null
+    },
+    {
+      "test_case_id": "TC-00007",
+      "title": "REQ-ENR-001 - Verify access control for the operation",
+      "requirement_ids": [
+        "REQ-ENR-001"
+      ],
+      "scenario_ids": [
+        "TS-0007"
+      ],
+      "business_rule_ids": [
+        "BR-001",
+        "BR-002",
+        "BR-003"
+      ],
+      "summary": "Verify that the system behaves correctly for: Verify authentication, authorization and data access controls where applicable. Source: An authenticated learner can enroll in an available course. A learner cannot enroll in the same course more than once. If course enrollment reaches its maximum capacity, further enrollment must not be allowed. Concurrent enrollment requests must not cause capacity to be exceeded.",
+      "preconditions": [
+        "Test identities with distinct authorization levels are available"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "Authenticate using each test identity",
+          "expected_result": "Only authorized identities can perform the operation"
+        },
+        {
+          "step": 2,
+          "action": "Attempt the operation",
+          "expected_result": "Unauthorized attempts do not change protected state"
+        },
+        {
+          "step": 3,
+          "action": "Inspect response and persisted state",
+          "expected_result": "Unauthorized attempts do not change protected state"
+        }
+      ],
+      "expected_results": [
+        "Only authorized identities can perform the operation",
+        "Unauthorized attempts do not change protected state"
+      ],
+      "priority": "High",
+      "test_type": "Functional",
+      "techniques": [
+        "Boundary Value Analysis",
+        "Concurrency Testing",
+        "Decision Table Testing",
+        "Equivalence Partitioning",
+        "Negative Testing",
+        "Security Testing"
+      ],
+      "risk": "High",
+      "source": "Generated",
+      "reused_from": [],
+      "review_status": "Pending Review",
+      "tags": [
+        "Security"
+      ],
+      "quality_score": 100.0,
+      "duplicate_of": null
+    }
+  ],
+  "coverage": {
+    "requirements": {
+      "total": 1,
+      "covered": 1,
+      "uncovered": [],
+      "coverage_pct": 100.0
+    },
+    "scenarios": {
+      "total": 7,
+      "covered": 7,
+      "uncovered": [],
+      "coverage_pct": 100.0
+    },
+    "business_rules": {
+      "total": 3,
+      "covered": 3,
+      "uncovered": [],
+      "coverage_pct": 100.0
+    }
+  },
+  "quality_reviews": [
+    {
+      "test_case_id": "TC-00001",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00002",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00003",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00004",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00005",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00006",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00007",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    }
+  ],
+  "duplicates": [],
+  "retrieval_log": [
+    {
+      "requirement_id": "REQ-ENR-001",
+      "matches": [
+        {
+          "score": 0.1579,
+          "record": {
+            "test_case_id": "HIST-001",
+            "title": "Verify learner enrollment in open course",
+            "summary": "Learner enrolls in course with seats available",
+            "steps_text": [
+              "Open course catalogue",
+              "Select available course",
+              "Enroll"
+            ],
+            "approved": true
+          }
+        }
+      ]
+    }
+  ],
+  "approval_mode": "automatic"
+}

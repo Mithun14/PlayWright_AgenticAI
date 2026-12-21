@@ -1,0 +1,171 @@
+{
+  "report_version": "1.0",
+  "generated_at": "2026-12-19T10:27:28.150513+00:00",
+  "project": "LMS",
+  "summary": {
+    "requirements": 1,
+    "scenarios": 7,
+    "test_cases": 7,
+    "executed": 3,
+    "passed": 1,
+    "failed": 1,
+    "skipped": 1,
+    "blocked": 0,
+    "not_executed": 0,
+    "pass_rate_pct": 33.33,
+    "average_duration_seconds": 0.683,
+    "p95_duration_seconds": 1.24,
+    "defects": 1,
+    "quality_issues": 0,
+    "automated_test_cases": 0,
+    "automation_coverage_pct": 0.0,
+    "execution_sources": 1,
+    "api_samples": 0,
+    "security_findings": 0,
+    "rag_requirements_retrieved": 1
+  },
+  "coverage": {
+    "requirements": {
+      "total": 1,
+      "covered": 1,
+      "uncovered": [],
+      "coverage_pct": 100.0
+    },
+    "scenarios": {
+      "total": 7,
+      "covered": 7,
+      "uncovered": [],
+      "coverage_pct": 100.0
+    },
+    "business_rules": {
+      "total": 3,
+      "covered": 3,
+      "uncovered": [],
+      "coverage_pct": 100.0
+    }
+  },
+  "execution_results": [
+    {
+      "test_case_id": "TC-001",
+      "test_name": "Successful enrollment",
+      "status": "Passed",
+      "duration_seconds": 1.24,
+      "actual_result": "Enrollment confirmation displayed",
+      "source": "Example runner",
+      "executed_at": "2026-12-19T10:00:00Z"
+    },
+    {
+      "test_case_id": "TC-002",
+      "test_name": "Duplicate enrollment blocked",
+      "status": "Failed",
+      "duration_seconds": 0.81,
+      "message": "Expected validation message was not displayed",
+      "source": "Example runner",
+      "executed_at": "2026-12-19T10:01:00Z",
+      "evidence_path": "artifacts/TC-002.png"
+    },
+    {
+      "test_case_id": "TC-003",
+      "test_name": "Waitlist path",
+      "status": "Skipped",
+      "duration_seconds": 0,
+      "source": "Example runner"
+    }
+  ],
+  "defects": [
+    {
+      "defect_id": "BUG-101",
+      "title": "Duplicate enrollment validation missing",
+      "severity": "High",
+      "priority": "P1",
+      "status": "Open",
+      "test_case_id": "TC-002",
+      "owner": "Unassigned"
+    }
+  ],
+  "quality_reviews": [
+    {
+      "test_case_id": "TC-00001",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00002",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00003",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00004",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00005",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00006",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    },
+    {
+      "test_case_id": "TC-00007",
+      "quality_score": 100.0,
+      "status": "Pass",
+      "issues": []
+    }
+  ],
+  "retrieval_log": [
+    {
+      "requirement_id": "REQ-ENR-001",
+      "matches": [
+        {
+          "score": 0.1579,
+          "record": {
+            "test_case_id": "HIST-001",
+            "title": "Verify learner enrollment in open course",
+            "summary": "Learner enrolls in course with seats available",
+            "steps_text": [
+              "Open course catalogue",
+              "Select available course",
+              "Enroll"
+            ],
+            "approved": true
+          }
+        }
+      ]
+    }
+  ],
+  "automation_inventory": [],
+  "api_results": [],
+  "performance_summary": {
+    "sample_count": 3,
+    "average_seconds": 0.683,
+    "min_seconds": 0.0,
+    "max_seconds": 1.24,
+    "p50_seconds": 0.81,
+    "p90_seconds": 0.81,
+    "p95_seconds": 0.81,
+    "p99_seconds": 0.81,
+    "throughput_per_second": 1.463,
+    "error_rate_pct": 33.33
+  },
+  "security_findings": [],
+  "regression_analysis": {},
+  "audit_events": [],
+  "trend_snapshots": [],
+  "approval_mode": "automatic",
+  "metadata": {}
+}

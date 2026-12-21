@@ -1,0 +1,7 @@
+{
+  "results": [
+    {"test_case_id":"TC-001","test_name":"Successful enrollment","status":"Passed","duration_seconds":1.24,"actual_result":"Enrollment confirmation displayed","source":"Example runner","executed_at":"2026-12-19T10:00:00Z"},
+    {"test_case_id":"TC-002","test_name":"Duplicate enrollment blocked","status":"Failed","duration_seconds":0.81,"message":"Expected validation message was not displayed","source":"Example runner","executed_at":"2026-12-19T10:01:00Z","evidence_path":"artifacts/TC-002.png"},
+    {"test_case_id":"TC-003","test_name":"Waitlist path","status":"Skipped","duration_seconds":0,"source":"Example runner"}
+  ]
+}
